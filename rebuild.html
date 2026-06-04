@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>星月写作Pro v7 - 恢复中</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F7F8FA;font-family:system-ui,sans-serif;color:#333;display:flex:justify-content:center;align-items:center;height:100vh;flex-direction:column;gap:20px}
+h1{color:#2976FF}
+p{color:#666;max-width:500px;text-align:center;line-height:1.8}
+.btn{padding:10px 24px;background:#2976FF;color:white;border:none;border-radius:8px;font-size:15px;cursor:pointer}
+</style>
+</head>
+<body>
+<h1>🌙 星月写作Pro</h1>
+<p>前端页面文件需要重建。<br>项目数据（作品、章节等）完好无损。<br>将继续重建完整界面，请稍候...</p>
+<button class="btn" onclick="location.reload()">刷新重试</button>
+<script>
+// Server check
+fetch('/api/works').then(r=>r.json()).then(d=>{
+  document.body.innerHTML += '<p style="color:green">✅ 服务器正常，已加载 '+d.length+' 部作品</p>';
+}).catch(e=>{
+  document.body.innerHTML += '<p style="color:red">❌ 服务器连接失败</p>';
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Test Page</title>
+  <style>
+    body { font-family: sans-serif; padding: 20px; }
+    .test-btn { padding: 10px 20px; background: #4361ee; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    .test-btn:hover { background: #3651de; }
+  </style>
+</head>
+<body>
+  <h1>Test Page</h1>
+  <p>If you see this and the button works, the issue is with the main page JavaScript.</p>
+
+  <button class="test-btn" onclick="testClick()">Test Button</button>
+  <p id="result"></p>
+
+  <script>
+    function testClick() {
+      document.getElementById('result').textContent = 'Button clicked at ' + new Date();
+      alert('JavaScript is working!');
+    }
+    console.log('Test script loaded');
+  </script>
+</body>
+</html>

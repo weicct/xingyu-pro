@@ -1,0 +1,6 @@
+[2026-06-01T10:48:34.643Z] [INIT] Deep Copilot debug log started. file=g:\xingyu-pro\.deep-copilot\logs\session-2026-06-01T10-48-34-642Z.log
+[2026-06-01T10:48:34.643Z] [ACTIVATE] {"version":"0.43.1"}
+[2026-06-01T10:48:34.644Z] [PROVIDERS_LOADED] {"count":4,"ids":["anthropic","custom","deepseek","openai"]}
+[2026-06-01T10:48:34.648Z] [TERMINAL_MONITOR_STARTED] {}
+[2026-06-01T10:48:34.649Z] [STATUSBAR_REGISTERED] {"id":"deepseekAgent.statusBar"}
+[2026-06-01T10:48:34.654Z] [INLINE_COMPLETION_REGISTERED]

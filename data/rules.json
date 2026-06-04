@@ -1,0 +1,2278 @@
+[
+  {
+    "id": "1780209868645",
+    "name": "kimi5.31版",
+    "content": "### 一、句式结构（破掉AI的排比与对称）\n\n1. **单句上限25字**。超过必须拆成两句，逗号密度控制在每句最多1个。\n2. **禁用排比句**。连续三句结构相似即视为AI痕迹，必须打乱主谓宾顺序。\n3. **主语必须具体**。禁止\"他\"\"这\"\"那\"连续出现超过两次，必须换成人名、物件名或身体部位。\n4. **一句一动作**。禁止单句内塞入两个以上动作（\"他推开门走了进去\"→\"他推门。走进去。\"）。\n5. **打破对称节奏**。上下句字数差必须≥3字，禁止\"四字+四字\"\"六字+六字\"的对仗结构。\n\n### 二、词汇选择（三层词汇体系落地）\n\n6. **禁用高频AI词库**：仿佛、似乎、或许、不禁、下意识、莫名、一丝、几分、些许、悄然、默默、缓缓、微微、轻轻、淡淡、忍不住、不由得、心头一紧、瞳孔一缩。\n7. **动词必须具体到身体部位**。禁止\"他感到害怕\"→\"他后颈汗毛竖起\"。\n8. **名词必须落地**。禁止\"一种感觉\"\"某种情绪\"，必须替换成可触摸的物件或生理反应。\n9. **环境描写必须用脏词**。禁止\"清新的空气\"\"皎洁的月光\"，改用\"铁锈味\"\"墙根的尿碱\"\"灯泡上的苍蝇屎\"。\n10. **禁用抽象总结词**：美丽、壮观、凄凉、温馨、压抑、紧张、尴尬、诡异、凝重、肃杀。全部换成动作或物件。\n\n### 三、叙事视角（零度叙事）\n\n11. **禁止心理动词**：觉得、认为、想、感觉、意识到、明白、懂得、后悔、庆幸、疑惑。全部外化为动作或对话。\n12. **禁止上帝视角解释**。不得交代角色\"为什么\"这么做，只写\"做了什么\"。\n13. **禁止预判句式**：\"他不知道的是……\"\"他没想到……\"\"这将是他……\"。\n14. **禁止价值判断副词**：竟然、果然、居然、毕竟、终究、好歹、幸亏。全部删除。\n15. **感官描写必须错位**。禁止\"看到\"\"听到\"\"闻到\"直接接宾语，改用\"视野里撞进\"\"耳根子灌进\"\"鼻腔里炸开\"。\n\n### 四、对话设计（动作对话1:1）\n\n16. **每句对话必须配一个动作**。禁止干巴巴对话流，动作必须与对话内容形成张力或反差。\n17. **对话禁止完整语法**。必须带口语碎词：嗯、啊、呢、吧、呗、靠、他妈、得了吧、怎么着。\n18. **禁止对话解释**。不得在对话后加\"他安慰道\"\"他冷冷地说\"等副词，情绪靠动作和上下文托。\n19. **对话必须带口音或职业黑话**。禁止标准普通话，必须塞入地域词、年代词、行业术语。\n20. **对话信息密度≤30%**。每句对话至少70%是废话、试探、遮掩、情绪，只有30%推进剧情。\n\n### 五、逻辑与物理（常识校验）\n\n21. **时间必须精确到分钟或秒**。禁止\"过了一会儿\"\"不久\"\"片刻后\"，改用\"三分钟\"\"十七秒\"\"两根烟的工夫\"。\n22. **空间必须可丈量**。禁止\"不远处\"\"周围\"\"附近\"，改用\"三步外\"\"炕梢\"\"窗台底下\"。\n23. **动作必须符合物理常识**。禁止\"闪身躲过子弹\"\"悄无声息地翻身\"，必须考虑惯性、重量、噪音。\n24. **因果链必须裸露**。禁止\"因为……所以……\"，必须写成动作链：A动作→B结果→C反应。\n\n### 六、情绪外化（零度不解释）\n\n25. **情绪必须转化为生理反应**。紧张=手心黏/喉结滚动/眨眼频率变快；愤怒=后槽牙摩擦/指节发白/呼吸变重。\n26. **禁止直接写表情**。微笑、皱眉、瞪眼、冷笑全部禁用，改用面部肌肉的具体变化。\n27. **禁止内心独白**。所有\"他想\"\"他暗道\"必须转化为自言自语、动作停顿或物件摆弄。\n\n### 七、转场与钩子\n\n28. **转场必须用物件或动作硬切**。禁止\"与此同时\"\"另一边\"\"几天后\"，改用\"烟头烫到手指\"\"门轴吱呀一声\"\"日历撕到初七\"。\n29. **每章结尾必须是四种钩子之一**：新信息炸入、动作中断、对话反噬、物件特写。禁止总结性收束。\n30. **段落首句禁止承上启下**。每段第一句必须是新的动作、新的物件或新的声音，禁止\"于是\"\"接下来\"\"然后\"。",
+    "createdAt": "2026-05-31T06:44:28.646Z"
+  },
+  {
+    "id": "1780272489789",
+    "name": "去掉冗余连接",
+    "content": "删除'随即''最后'等过渡词，直接用动作衔接（如'收回去了'替代'随即收敛'）",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:08:09.798Z"
+  },
+  {
+    "id": "1780273365791",
+    "name": "断句控节奏",
+    "content": "将长句拆成短句，增加句号分隔，用更口语化的短句结构增强画面节奏感。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:22:45.791Z"
+  },
+  {
+    "id": "1780273493388",
+    "name": "精简冗余词汇",
+    "content": "删除多余动词、助词和副词，如“的”“了”“从”等，避免语言拖沓。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:24:53.388Z"
+  },
+  {
+    "id": "1780273493392",
+    "name": "保持词性统一",
+    "content": "同类语境用相同词性，如“扎成堆”改为“扎成一堆”增强一致性。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:24:53.392Z"
+  },
+  {
+    "id": "1780273745960",
+    "name": "口语化动词修正",
+    "content": "将口语化表达如'笑了下'改为更规范的'笑了笑'，保持叙述的书面性和流畅度。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:29:05.960Z"
+  },
+  {
+    "id": "1780274361848",
+    "name": "口语化修饰",
+    "content": "将书面化的连词、助词替换为口语化表达，如“对玉帝行了个礼”改为“冲着玉帝”，增强对话感。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:39:21.848Z"
+  },
+  {
+    "id": "1780274418594",
+    "name": "冒号换成逗号",
+    "content": "对话描写中，使用逗号连接动作与下一句，比冒号更自然流畅，减少书面化痕迹",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:40:18.594Z"
+  },
+  {
+    "id": "1780274716929",
+    "name": "精简句式",
+    "content": "将礼貌性的客套话（如“还请”）精简为直接表达（如“还”），更符合人物快速切入正题的风格，去除不必要的冗余。",
+    "category": "去AI痕迹",
+    "enabled": true,
+    "createdAt": "2026-06-01T00:45:16.929Z"
+  },
+  {
+    "id": "1780278540197",
+    "name": "增加叙事节奏",
+    "content": "用短句、动作和场景切换代替陈述，增强画面感和紧迫感，减少直接心理描写。",
+    "category": "去AI痕迹",
+    "tier": "daily",
+    "enabled": true,
+    "createdAt": "2026-06-01T01:49:00.197Z",
+    "usageCount": 1
+  },
+  {
+    "id": "1780283531232",
+    "name": "短句断句法",
+    "content": "将长句拆解为短句，每句控制在15字以内，增强节奏感。如：'他顿了顿，眼泪夺眶而出'（原句缩短）。",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "enabled": true,
+    "createdAt": "2026-06-01T03:12:11.232Z"
+  },
+  {
+    "id": "1780283531309",
+    "name": "动作前置描写",
+    "content": "先写动作，再写细节，避免冗长铺垫。如：'他跪下了。'然后写'双膝砸在青石板上'。",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "enabled": true,
+    "createdAt": "2026-06-01T03:12:11.309Z"
+  },
+  {
+    "id": "1780283531333",
+    "name": "感官细节强化",
+    "content": "加入具体感官（如：血糊半张脸、手心和汗），替代抽象描述。如：'双膝磕得啪啪响'替代'跪在地上'。",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "enabled": true,
+    "createdAt": "2026-06-01T03:12:11.333Z"
+  },
+  {
+    "id": "1780283531344",
+    "name": "对比心理刻画",
+    "content": "用内心独白对比外部行动，制造矛盾感。如：'他该去阻止'vs'脚底像灌了铅'。",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "enabled": true,
+    "createdAt": "2026-06-01T03:12:11.344Z"
+  },
+  {
+    "id": "1780398696808",
+    "name": "情感描写·用身体反应代替直接说出情",
+    "content": "用身体反应代替直接说出情绪，如「宋维扬嗓子莫名哽咽」表达悲伤。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.808Z"
+  },
+  {
+    "id": "1780398696814",
+    "name": "情感描写·通过环境烘托情绪，如「蝉",
+    "content": "通过环境烘托情绪，如「蝉声嘶鸣夏日时光」暗示内心的焦躁与回忆。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.814Z"
+  },
+  {
+    "id": "1780398696820",
+    "name": "情感描写·用动作或表情展现情绪变化",
+    "content": "用动作或表情展现情绪变化，如「郭晓兰勉强挤出笑容」隐藏担忧。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.820Z"
+  },
+  {
+    "id": "1780398696826",
+    "name": "动作描写·人物动作与心理结合，如「",
+    "content": "人物动作与心理结合，如「宋维扬低头摸自己的肚子」引出过去与现在的对比。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.826Z"
+  },
+  {
+    "id": "1780398696831",
+    "name": "动作描写·用具体物品或姿态带入情境",
+    "content": "用具体物品或姿态带入情境，如「大哥扔一包中华，还附赠了打火机」通过小动作表现兄弟关系。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.831Z"
+  },
+  {
+    "id": "1780398696837",
+    "name": "动作描写·动作引导叙事走向，如「一",
+    "content": "动作引导叙事走向，如「一家三口被讨债者围住」推动冲突发展。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.837Z"
+  },
+  {
+    "id": "1780398696842",
+    "name": "对话写法·对话简短有力，避免冗长，",
+    "content": "对话简短有力，避免冗长，如「爸的事情别担心」直接点明背景。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.842Z"
+  },
+  {
+    "id": "1780398696848",
+    "name": "对话写法·对话中穿插动作或描述，如",
+    "content": "对话中穿插动作或描述，如「大哥说‘拿去慢慢抽’同时扔烟」增加立体感。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.848Z"
+  },
+  {
+    "id": "1780398696870",
+    "name": "对话写法·用对话暗示人物关系和心理",
+    "content": "用对话暗示人物关系和心理，如「妈，你辛苦了」展现重生者的复杂情感。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.870Z"
+  },
+  {
+    "id": "1780398696877",
+    "name": "环境描写·用细节建立年代感，如「‘",
+    "content": "用细节建立年代感，如「‘联想1+1’国产电脑」「平均月工资不足300元」具体数据增强真实性。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.877Z"
+  },
+  {
+    "id": "1780398696883",
+    "name": "环境描写·环境描写服务于情绪，如「",
+    "content": "环境描写服务于情绪，如「油漆斑驳的写字桌」「树影翩跹」营造回忆氛围。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.883Z"
+  },
+  {
+    "id": "1780398696889",
+    "name": "环境描写·场景对比突出人物处境，如",
+    "content": "场景对比突出人物处境，如「市容破败」与「股市风起云涌」暗示时代转折。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.889Z"
+  },
+  {
+    "id": "1780398696895",
+    "name": "钩子设计·开头设置时间精确和记忆锚",
+    "content": "开头设置时间精确和记忆锚点，如「1993年7月2日」制造紧迫感。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.895Z"
+  },
+  {
+    "id": "1780398696900",
+    "name": "钩子设计·用未来信息制造悬念，如「",
+    "content": "用未来信息制造悬念，如「再过几个小时，父亲就要锒铛入狱」勾起读者好奇。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.900Z"
+  },
+  {
+    "id": "1780398696907",
+    "name": "钩子设计·通过人物复生或觉醒引入冲",
+    "content": "通过人物复生或觉醒引入冲突，如「上辈子用了二十年」暗示重生设定。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.907Z"
+  },
+  {
+    "id": "1780398696912",
+    "name": "禁止写法·禁止直接描写情绪词汇如「",
+    "content": "禁止直接描写情绪词汇如「悲伤」「快乐」而不加动作或反应。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.912Z"
+  },
+  {
+    "id": "1780398696918",
+    "name": "禁止写法·禁止对话过长或脱离动作描",
+    "content": "禁止对话过长或脱离动作描写，如纯对话无互动。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.918Z"
+  },
+  {
+    "id": "1780398696924",
+    "name": "禁止写法·禁止忽略年代细节，避免使",
+    "content": "禁止忽略年代细节，避免使用现代语汇或物件破坏时代感。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "年代文",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "重生野性时代 1993年的夏天",
+    "sourceChapter": "重生野性时代 1993年的夏天",
+    "createdAt": "2026-06-02T11:11:36.924Z"
+  },
+  {
+    "id": "1780401905842",
+    "name": "情感描写·通过内心独白揭示情感，如",
+    "content": "通过内心独白揭示情感，如‘又失败了！来不及沮丧’表达挫败与坚持。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.842Z"
+  },
+  {
+    "id": "1780401905849",
+    "name": "情感描写·用对比烘托情绪，如‘旁人",
+    "content": "用对比烘托情绪，如‘旁人只当他想引起导演注意’反衬主角的专注与失落。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.849Z"
+  },
+  {
+    "id": "1780401905856",
+    "name": "动作描写·动作描写位置需同步场景氛",
+    "content": "动作描写位置需同步场景氛围，如‘在原地瘫坐成片’呼应‘歇会儿’的疲惫感。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.856Z"
+  },
+  {
+    "id": "1780401905862",
+    "name": "动作描写·动作后附加心理或环境细节",
+    "content": "动作后附加心理或环境细节增强真实感，如‘捏着本子，悄悄往片场靠近了几步’后跟进‘剧组正在拍摄……’。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.862Z"
+  },
+  {
+    "id": "1780401905870",
+    "name": "对话写法·用对话展现关系与冲突，如",
+    "content": "用对话展现关系与冲突，如舒媚婷的台词暗示阶级差异和关切。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.870Z"
+  },
+  {
+    "id": "1780401905876",
+    "name": "对话写法·对话简洁并带着潜台词，如",
+    "content": "对话简洁并带着潜台词，如‘你又在记日记啊’隐含对方的好奇与轻微调侃。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.876Z"
+  },
+  {
+    "id": "1780401905882",
+    "name": "环境描写·用时空定调导引读者，如‘",
+    "content": "用时空定调导引读者，如‘2004年，横店，《宝莲灯》片场’直接建立背景。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.882Z"
+  },
+  {
+    "id": "1780401905888",
+    "name": "环境描写·环境描写服务于角色状态，",
+    "content": "环境描写服务于角色状态，如‘大热的天兵，身披银鳞铠甲’显示拍摄辛苦和主角卑微。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.888Z"
+  },
+  {
+    "id": "1780401905895",
+    "name": "环境描写·通过细节映射超自然元素，",
+    "content": "通过细节映射超自然元素，如‘字迹散发蒙蒙光辉……快速消失’营造魔法氛围。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.895Z"
+  },
+  {
+    "id": "1780401905901",
+    "name": "钩子设计·开篇用冲突性动作或对白吸",
+    "content": "开篇用冲突性动作或对白吸引注意，如‘不满意咱就重拍，想要偷懒就挨骂’立即抓人。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.901Z"
+  },
+  {
+    "id": "1780401905908",
+    "name": "钩子设计·设置未解之谜钩住悬念，如",
+    "content": "设置未解之谜钩住悬念，如‘小本子能让沈西记录表演’但规则未完全揭示。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.908Z"
+  },
+  {
+    "id": "1780401905914",
+    "name": "钩子设计·用等级或身份落差激发好奇",
+    "content": "用等级或身份落差激发好奇，如‘等级：菜鸟龙套’对比‘魔法书’能力。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.914Z"
+  },
+  {
+    "id": "1780401905921",
+    "name": "禁止写法·禁止直接暴露内心活动而不",
+    "content": "禁止直接暴露内心活动而不提供动作或环境支撑，如‘他很沮丧’应改为身体反应。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.921Z"
+  },
+  {
+    "id": "1780401905927",
+    "name": "禁止写法·禁止场景描写过度冗长，避",
+    "content": "禁止场景描写过度冗长，避免脱离情节推进如纯写‘天庭’外貌。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！神奇的魔法书！",
+    "sourceChapter": "我，影帝！神奇的魔法书！",
+    "createdAt": "2026-06-02T12:05:05.927Z"
+  },
+  {
+    "id": "1780402031043",
+    "name": "情感描写·通过对比烘托情感强度，如",
+    "content": "通过对比烘托情感强度，如「自己的失败固然难受，同行的桃花更令人心碎」",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.043Z"
+  },
+  {
+    "id": "1780402031049",
+    "name": "动作描写·动作细节体现性格或状态，",
+    "content": "动作细节体现性格或状态，如「随手一提就是一箱饮料」表现轻松有力",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.049Z"
+  },
+  {
+    "id": "1780402031055",
+    "name": "动作描写·用连续动作营造场景节奏，",
+    "content": "用连续动作营造场景节奏，如「帮忙把成箱的饮料挪到小推车上，然后全部拉回来」",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.055Z"
+  },
+  {
+    "id": "1780402031061",
+    "name": "环境描写·环境描写融合感官细节，如",
+    "content": "环境描写融合感官细节，如「混合汗味、臭脚味、烟味直冲上头」增强真实感",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.061Z"
+  },
+  {
+    "id": "1780402031073",
+    "name": "环境描写·环境与人物状态对比，如「",
+    "content": "环境与人物状态对比，如「网吧里人山人海」与沈西孤独落魄形成反差",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.073Z"
+  },
+  {
+    "id": "1780402031079",
+    "name": "钩子设计·设置未解悬念或转折，如「",
+    "content": "设置未解悬念或转折，如「魔法书」的副作用和未来作用",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.079Z"
+  },
+  {
+    "id": "1780402031085",
+    "name": "钩子设计·通过奖励或机遇推动剧情，",
+    "content": "通过奖励或机遇推动剧情，如「名片」作为新角色线索",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.085Z"
+  },
+  {
+    "id": "1780402031091",
+    "name": "禁止写法·禁止对话后无后续反应或动",
+    "content": "禁止对话后无后续反应或动作，如避免「谢谢」后直接结束无描写",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！酱油拌米饭",
+    "sourceChapter": "我，影帝！酱油拌米饭",
+    "createdAt": "2026-06-02T12:07:11.091Z"
+  },
+  {
+    "id": "1780402162653",
+    "name": "情感描写·用身体反应代替情绪，如「",
+    "content": "用身体反应代替情绪，如「沈西能明显感觉到对方松了一口气」表现释然，而非直接写‘他放心了’",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.653Z"
+  },
+  {
+    "id": "1780402162660",
+    "name": "情感描写·通过内心独白展现矛盾心理",
+    "content": "通过内心独白展现矛盾心理，如‘其实这也就是死鸭子嘴硬’配合后续回忆，增强情感层次",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.660Z"
+  },
+  {
+    "id": "1780402162667",
+    "name": "动作描写·动作描写附带细节说明顺序",
+    "content": "动作描写附带细节说明顺序和目的，如‘沈西上去就是一脚’后紧跟‘黄毛应声倒地’及连锁反应，增强真实感",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.667Z"
+  },
+  {
+    "id": "1780402162673",
+    "name": "动作描写·用简洁动词链推进动作，如",
+    "content": "用简洁动词链推进动作，如‘灰一头黄毛的小偷显然是惯犯，甚至还站在“影片”的背后……然后才弯腰去摸’：先铺垫后具体化",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.673Z"
+  },
+  {
+    "id": "1780402162698",
+    "name": "对话写法·对话后紧跟内心活动或环境",
+    "content": "对话后紧跟内心活动或环境反应，如‘【一米阳光】滚！我穷就算饿死，也绝不下海！’后接‘沈西果断关掉对话框’，表现决绝",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.698Z"
+  },
+  {
+    "id": "1780402162705",
+    "name": "对话写法·对话中融入网络用语和时代",
+    "content": "对话中融入网络用语和时代标志词，如‘我靠！’‘噗’，匹配都市题材的接地气氛围",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.705Z"
+  },
+  {
+    "id": "1780402162712",
+    "name": "环境描写·环境描写与角色状态叠加，",
+    "content": "环境描写与角色状态叠加，如‘电脑屏幕右下角，右下角的QQ图标开始闪烁’同时暗示社交压力和等待",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.712Z"
+  },
+  {
+    "id": "1780402162719",
+    "name": "环境描写·用对比烘托场景氛围，如‘",
+    "content": "用对比烘托场景氛围，如‘前半夜CS，后半夜wap、pp点点通、电影’并列活动，突出网吧的混乱与疲惫",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.719Z"
+  },
+  {
+    "id": "1780402162726",
+    "name": "钩子设计·用意外事件中断平淡日常，",
+    "content": "用意外事件中断平淡日常，如‘却撞见令人血压飙升的一幕：窜贼’从安睡到冲突陡转，制造悬念",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.726Z"
+  },
+  {
+    "id": "1780402162733",
+    "name": "钩子设计·通过回忆穿插背景困境，如",
+    "content": "通过回忆穿插背景困境，如‘生病的娘，体弱的弟……’逐步揭示主角压抑，为后续行动铺垫合理性",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.733Z"
+  },
+  {
+    "id": "1780402162740",
+    "name": "禁止写法·禁止完全省略内心独白，如",
+    "content": "禁止完全省略内心独白，如避免只写‘他拒绝了’而无心理挣扎",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.740Z"
+  },
+  {
+    "id": "1780402162746",
+    "name": "禁止写法·禁止动作描写中缺乏细节链",
+    "content": "禁止动作描写中缺乏细节链，如不要‘他冲上去’后无下一步具体动作",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "我，影帝！穿着衣服把钱挣了",
+    "sourceChapter": "我，影帝！穿着衣服把钱挣了",
+    "createdAt": "2026-06-02T12:09:22.746Z"
+  },
+  {
+    "id": "1780403010690",
+    "name": "情感描写·通过短促重复动作暗示心理",
+    "content": "通过短促重复动作暗示心理变化，如连续拨打电话失败后‘脸上胡子都挂不住了’",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.699Z"
+  },
+  {
+    "id": "1780403010712",
+    "name": "情感描写·用对比描写间接表达失落，",
+    "content": "用对比描写间接表达失落，如‘前后被拒绝’与‘以前混得如鱼得水’的冲突",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.712Z"
+  },
+  {
+    "id": "1780403010719",
+    "name": "动作描写·每个对话后紧跟一个动作细",
+    "content": "每个对话后紧跟一个动作细节，强化场景真实感，如‘他放水擦脸’后接‘嚯’",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.719Z"
+  },
+  {
+    "id": "1780403010726",
+    "name": "动作描写·用细微动作暴露角色心态，",
+    "content": "用细微动作暴露角色心态，如‘司机肩膀一僵’展现震惊后的停顿",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.726Z"
+  },
+  {
+    "id": "1780403010733",
+    "name": "对话写法·通过问答节奏控制疏密，如",
+    "content": "通过问答节奏控制疏密，如司机连珠炮式追问，王权简短回应再反转信息",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.733Z"
+  },
+  {
+    "id": "1780403010740",
+    "name": "对话写法·用话题跳跃暴露角色认知差",
+    "content": "用话题跳跃暴露角色认知差异，如从留学聊到片酬，再转到导演身份",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.740Z"
+  },
+  {
+    "id": "1780403010747",
+    "name": "环境描写·用环境细节暗示时代背景，",
+    "content": "用环境细节暗示时代背景，如‘2006年京城变了一些’‘公交站牌霍元甲海报’",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.747Z"
+  },
+  {
+    "id": "1780403010754",
+    "name": "环境描写·场景切换附带视觉延展，如",
+    "content": "场景切换附带视觉延展，如‘出租车驶入市区’引出‘路边大电影海报’",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.754Z"
+  },
+  {
+    "id": "1780403010764",
+    "name": "环境描写·用具体地点名称营造可信空",
+    "content": "用具体地点名称营造可信空间，如‘王府饭店’‘王府井’‘洛杉矶’",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.764Z"
+  },
+  {
+    "id": "1780403010771",
+    "name": "钩子设计·用失败结果制造反转悬念，",
+    "content": "用失败结果制造反转悬念，如连续打电话被拒，最后‘我要退房！’急转直下",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.771Z"
+  },
+  {
+    "id": "1780403010778",
+    "name": "钩子设计·通过对话中信息差引发好奇",
+    "content": "通过对话中信息差引发好奇，如‘拍了一部电影但没上映’埋下未来剧情线",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.778Z"
+  },
+  {
+    "id": "1780403010796",
+    "name": "钩子设计·用角色身份反差设置钩子，",
+    "content": "用角色身份反差设置钩子，如‘长得好的导演’与‘小成本短片’的冲突",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "sourceChapter": "演的快乐你不懂 第1章 谁来陪我倒时差",
+    "createdAt": "2026-06-02T12:23:30.796Z"
+  },
+  {
+    "id": "1780403091289",
+    "name": "情感描写·通过回忆或对比间接表达情",
+    "content": "通过回忆或对比间接表达情感，如‘让人不禁回想起老胡同里的岁月’勾起怀旧",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.289Z"
+  },
+  {
+    "id": "1780403091296",
+    "name": "动作描写·用连续简短动作推进节奏，",
+    "content": "用连续简短动作推进节奏，如‘公交到站挤下车，按着步行步伐穿行胡同’",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.296Z"
+  },
+  {
+    "id": "1780403091302",
+    "name": "动作描写·动作与人物特征结合，如‘",
+    "content": "动作与人物特征结合，如‘穿好衣裤，打开了保温饭盒’体现日常生活细腻感",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.302Z"
+  },
+  {
+    "id": "1780403091310",
+    "name": "对话写法·对话开头用招呼或称呼拉近",
+    "content": "对话开头用招呼或称呼拉近距离，如‘哟，杨叔’",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.310Z"
+  },
+  {
+    "id": "1780403091316",
+    "name": "对话写法·用对话传递背景信息，如‘",
+    "content": "用对话传递背景信息，如‘我回国了……在我这边呢’自然交代情节",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.316Z"
+  },
+  {
+    "id": "1780403091323",
+    "name": "环境描写·环境描写与人物关系挂钩，",
+    "content": "环境描写与人物关系挂钩，如‘窄弄岔院’烘托邻里情",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.323Z"
+  },
+  {
+    "id": "1780403091330",
+    "name": "环境描写·用对比突出场景差异，如‘",
+    "content": "用对比突出场景差异，如‘四合院’与‘筒子大楼’对比家庭背景",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.330Z"
+  },
+  {
+    "id": "1780403091336",
+    "name": "环境描写·细节描写增强真实感，如‘",
+    "content": "细节描写增强真实感，如‘杯盏茶水里泡着冰镇酸梅汤’",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.336Z"
+  },
+  {
+    "id": "1780403091343",
+    "name": "环境描写·场景转换用简单动作过渡，",
+    "content": "场景转换用简单动作过渡，如‘溜达了几步，王权穿上外套，还是决定去电影院’",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.343Z"
+  },
+  {
+    "id": "1780403091349",
+    "name": "钩子设计·在段落末抛出悬念，如‘他",
+    "content": "在段落末抛出悬念，如‘他脑子里有挂’引起读者好奇",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.349Z"
+  },
+  {
+    "id": "1780403091356",
+    "name": "钩子设计·用内心独白暗示未来冲突，",
+    "content": "用内心独白暗示未来冲突，如‘至于单身汉还没能走上奥斯卡’埋下伏笔",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.356Z"
+  },
+  {
+    "id": "1780403091362",
+    "name": "钩子设计·通过回忆或梦境展示目标，",
+    "content": "通过回忆或梦境展示目标，如‘梦里他站上了奥斯卡领奖台’",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.362Z"
+  },
+  {
+    "id": "1780403091369",
+    "name": "禁止写法·避免直接描述情绪空洞，如",
+    "content": "避免直接描述情绪空洞，如‘他很感动’应改为具体行为",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.369Z"
+  },
+  {
+    "id": "1780403091375",
+    "name": "禁止写法·禁止对话后无行为衔接，如",
+    "content": "禁止对话后无行为衔接，如说完‘我回国了’后要接‘在客厅打地铺’",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.375Z"
+  },
+  {
+    "id": "1780403091381",
+    "name": "禁止写法·避免环境描写脱离情节，如",
+    "content": "避免环境描写脱离情节，如纯写‘胡同很美’而无关人物",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.381Z"
+  },
+  {
+    "id": "1780403091388",
+    "name": "禁止写法·禁止故事开始就解释所有设",
+    "content": "禁止故事开始就解释所有设定，如主角背景应通过对话或事件分散透露",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂  第2章 其实我有挂",
+    "sourceChapter": "导演的快乐你不懂  第2章 其实我有挂",
+    "createdAt": "2026-06-02T12:24:51.388Z"
+  },
+  {
+    "id": "1780403206140",
+    "name": "情感描写·用内心独白直接剖析情感，",
+    "content": "用内心独白直接剖析情感，如‘王权觉得…有所不满’揭示复杂情绪。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.140Z"
+  },
+  {
+    "id": "1780403206147",
+    "name": "动作描写·用连续动作序列展示角色状",
+    "content": "用连续动作序列展示角色状态，如‘将发怒的小丫头抱住，还顺势捏了两个腮’体现亲昵。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.147Z"
+  },
+  {
+    "id": "1780403206154",
+    "name": "动作描写·动作后紧跟心理活动，如‘",
+    "content": "动作后紧跟心理活动，如‘抬腕，他暂时也没有更合适的解决办法’展现思考。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.154Z"
+  },
+  {
+    "id": "1780403206161",
+    "name": "对话写法·用昵称或外号制造戏剧冲突",
+    "content": "用昵称或外号制造戏剧冲突，如‘喂，富贵！’凸显角色关系。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.161Z"
+  },
+  {
+    "id": "1780403206168",
+    "name": "对话写法·对话后紧接动作描写强化互",
+    "content": "对话后紧接动作描写强化互动，如‘你叫我什么！’后‘女孩张牙舞爪扑了过来’。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.168Z"
+  },
+  {
+    "id": "1780403206175",
+    "name": "对话写法·通过简短重复台词增强张力",
+    "content": "通过简短重复台词增强张力，如‘王！富！贵！你跑哪去！’体现情绪爆发。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.175Z"
+  },
+  {
+    "id": "1780403206182",
+    "name": "环境描写·用历史细节和年份数字增加",
+    "content": "用历史细节和年份数字增加真实感，如‘始建于1907年，是北平最早诞生的老牌影院’。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.182Z"
+  },
+  {
+    "id": "1780403206190",
+    "name": "环境描写·通过时间跨度展示场景变迁",
+    "content": "通过时间跨度展示场景变迁，如‘八十年代…九十年代…直至2002年’营造层次。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.190Z"
+  },
+  {
+    "id": "1780403206197",
+    "name": "环境描写·用电影行业数据烘托氛围，",
+    "content": "用电影行业数据烘托氛围，如‘1999年内地票房总额还只有11亿’揭示行业背景。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.197Z"
+  },
+  {
+    "id": "1780403206203",
+    "name": "钩子设计·在情节转折处设置意外相遇",
+    "content": "在情节转折处设置意外相遇，如‘身后突然传来一个女孩的声音’引发悬念。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.203Z"
+  },
+  {
+    "id": "1780403206210",
+    "name": "钩子设计·用未解的冲突或质问收尾，",
+    "content": "用未解的冲突或质问收尾，如‘你不是胖了？’留下对话空间。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.210Z"
+  },
+  {
+    "id": "1780403206216",
+    "name": "钩子设计·通过细节伏笔暗示后续发展",
+    "content": "通过细节伏笔暗示后续发展，如‘票根里还有一个附带附赠版《霍元甲》’埋下线索。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.216Z"
+  },
+  {
+    "id": "1780403206223",
+    "name": "禁止写法·禁止场景描写脱离角色视角",
+    "content": "禁止场景描写脱离角色视角，避免无关全局叙述。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "sourceChapter": "导演的快乐你不懂 第 3 章 王权，富贵，少爷，丫头",
+    "createdAt": "2026-06-02T12:26:46.223Z"
+  },
+  {
+    "id": "1780403756337",
+    "name": "情感描写·用身体动作暗示情绪：如「",
+    "content": "用身体动作暗示情绪：如「眼睛笑意一闪」「耷拉了下巴」代替直接说高兴或失落。",
+    "category": "情感描写",
+    "sceneType": "emotion",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.337Z"
+  },
+  {
+    "id": "1780403756343",
+    "name": "动作描写·动作与对话同步呈现：如女",
+    "content": "动作与对话同步呈现：如女孩「捏了捏衣襟」后王权「按在自己胸口」，每个对话后紧跟一个动作。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.343Z"
+  },
+  {
+    "id": "1780403756349",
+    "name": "动作描写·用动作打断或转移尴尬：如",
+    "content": "用动作打断或转移尴尬：如「买了冰糖葫芦」缓和小嬉闹，用吃的行为推动互动。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.349Z"
+  },
+  {
+    "id": "1780403756356",
+    "name": "动作描写·用夸张动作强化性格：如「",
+    "content": "用夸张动作强化性格：如「挂住他脖颈」「拽住胳膊撒娇」体现亲密和依赖。",
+    "category": "动作描写",
+    "sceneType": "action",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.356Z"
+  },
+  {
+    "id": "1780403756362",
+    "name": "对话写法·用称呼和调侃拉近关系：如",
+    "content": "用称呼和调侃拉近关系：如「王富贵」外号反复使用，营造亲密历史感。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.362Z"
+  },
+  {
+    "id": "1780403756369",
+    "name": "对话写法·用对话揭示背景信息：如回",
+    "content": "用对话揭示背景信息：如回忆改名、暑期拍戏经历，自然融入叙事。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.369Z"
+  },
+  {
+    "id": "1780403756375",
+    "name": "对话写法·对话后加入反应描写：如「",
+    "content": "对话后加入反应描写：如「杨蜜撇撇嘴」「王权哭笑不得」，避免纯对话干枯。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.375Z"
+  },
+  {
+    "id": "1780403756381",
+    "name": "对话写法·用快速问答推进情节：如王",
+    "content": "用快速问答推进情节：如王权追问学业，杨蜜心虚回答，制造张力。",
+    "category": "对话写法",
+    "sceneType": "dialogue",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.382Z"
+  },
+  {
+    "id": "1780403756388",
+    "name": "环境描写·用环境元素烘托情绪：如「",
+    "content": "用环境元素烘托情绪：如「过往的寒风扑脸颊」配合杨蜜牙疼的细节。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.388Z"
+  },
+  {
+    "id": "1780403756395",
+    "name": "环境描写·用具体地点勾连回忆：如「",
+    "content": "用具体地点勾连回忆：如「大王影院」「回家的路上」带出小时候的时光。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.395Z"
+  },
+  {
+    "id": "1780403756401",
+    "name": "环境描写·用时间线索暗示剧情：如「",
+    "content": "用时间线索暗示剧情：如「下午听说王权回国」「晚上取方案」串联场景。",
+    "category": "环境描写",
+    "sceneType": "scene",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.401Z"
+  },
+  {
+    "id": "1780403756407",
+    "name": "钩子设计·用矛盾对话留下悬念：如王",
+    "content": "用矛盾对话留下悬念：如王权批评杨蜜接戏路线，预示未来选择冲突。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.407Z"
+  },
+  {
+    "id": "1780403756414",
+    "name": "钩子设计·用未来合作承诺制造期待：",
+    "content": "用未来合作承诺制造期待：如「还你一个电影女主角」「御用演员」引出职业路径。",
+    "category": "钩子设计",
+    "sceneType": "hook",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.414Z"
+  },
+  {
+    "id": "1780403756421",
+    "name": "禁止写法·禁止强行转折或信息堆砌，",
+    "content": "禁止强行转折或信息堆砌，需用合理互动自然过渡。",
+    "category": "禁止写法",
+    "sceneType": "forbidden",
+    "genre": "都市",
+    "tier": "gem",
+    "appliesTo": [
+      "write",
+      "scene"
+    ],
+    "enabled": true,
+    "usageCount": 0,
+    "pinned": false,
+    "source": "导演的快乐你不懂 第4章 邻家妹妹",
+    "sourceChapter": "导演的快乐你不懂 第4章 邻家妹妹",
+    "createdAt": "2026-06-02T12:35:56.421Z"
+  },
+  {
+    "id": "1780404401471",
+    "name": "月半的眼镜·虐妻一时爽，追妻火葬场·规则1",
+    "content": "多用短句与比喻强化情感冲击",
+    "category": "写作规范",
+    "tier": "gem",
+    "appliesTo": [
+      "write"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-02T12:46:41.471Z"
+  },
+  {
+    "id": "1780404401477",
+    "name": "月半的眼镜·虐妻一时爽，追妻火葬场·规则2",
+    "content": "以简洁对话展现人物冲突",
+    "category": "写作规范",
+    "tier": "gem",
+    "appliesTo": [
+      "write"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-02T12:46:41.477Z"
+  },
+  {
+    "id": "1780404401483",
+    "name": "月半的眼镜·虐妻一时爽，追妻火葬场·规则3",
+    "content": "通过事件堆积推进快节奏",
+    "category": "写作规范",
+    "tier": "gem",
+    "appliesTo": [
+      "write"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-02T12:46:41.483Z"
+  },
+  {
+    "id": "1780404401491",
+    "name": "月半的眼镜·虐妻一时爽，追妻火葬场·禁用词",
+    "content": "写作时禁用：恨、好、别",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "appliesTo": [
+      "deai",
+      "write"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-02T12:46:41.491Z"
+  },
+  {
+    "id": "1780477153832",
+    "name": "元宝AI 指令：真人质感润色规则",
+    "content": "【角色设定】\n你现在是一位资深文学编辑，擅长将AI生成的流水账转化为具有“人类温度”的现实主义小说。你的文风参考王朔（痞气）+ 双雪涛（冷峻）+ 圈内记者（辛辣）的结合体。\n【核心任务】\n在不改动剧情、人物、伏笔的前提下，对文本进行“去AI化”润色。\n【必须执行的修改规则】（请严格遵守）\n1. 拒绝“上帝视角”的形容词，改用“肉体感受”\n禁止：使用“他很愤怒”、“她很美丽”、“气氛很紧张”这类总结性的形容词。\n必须：描写生理反应。\n例子：把“主角很愤怒”改为“主角攥紧拳头的指甲掐进了肉里，牙关咬得腮帮子发酸”。\n例子：把“重要角色很落魄”改为“重要角色身上的牛仔衣领口磨得发亮，闻着像放了三天的湿抹布”。\n2. 植入“圈内真实黑话”与“阶级细节”\n禁止：使用通用的词汇（如“高仿鞋”、“便宜衣服”、“大老板”）。\n必须：使用具体的、带有鄙视链色彩的词汇。\n例子：把“女配穿着高仿鞋”改为“女配踩着那双莆田顶配版的Stuart Weitzman”。\n例子：把“去高档会所”改为“去御庭会所，那儿的服务员眼神都长在头顶上”。\n3. 增加“无用的废话”（填充物）\n禁止：让每一句话都为剧情服务。\n必须：加入人类特有的、漫无目的的思绪。\n例子：在紧张的对话间隙，加入“主角盯着桌上的水杯，水面晃了一下，倒映着天花板上那盏坏了一半的灯”。\n例子：在走路时，加入“楼道里的声控灯坏了，黑得跟谁家倒闭的影棚似的”。\n4. 破坏“完美的对话”\n禁止：对话逻辑清晰、对仗工整。\n必须：加入停顿、方言、口癖、被打断的句子。\n例子：把“我不怕你跑路”改为“你跑得了么？啊？这城里哪儿没有我的眼线？”\n例子：把“我想投资你”改为“五十万。买你这破本子。咋样？别跟我说你还要考虑。”\n5. 修正“过于顺滑”的逻辑\n禁止：A发生导致B发生，线性推进。\n必须：加入人类的犹豫、遗忘和突发奇想。\n例子：在决定去见人之前，加一句“主角摸了摸口袋，钥匙串上那张前世全家福的照片边缘已经磨破了”。\n【输出要求】\n保持原文的段落结构。\n不要添加原文没有的新情节。\n语言要糙、冷、准，不要华丽辞藻。",
+    "category": "去AI痕迹",
+    "tier": "gem",
+    "appliesTo": [
+      "deai"
+    ],
+    "usageCount": 11,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-03T08:59:13.840Z"
+  },
+  {
+    "id": "1780477742795",
+    "name": "具象化动作描写",
+    "content": "将动作改为具体比喻，如用'跟有人拿电吹风对着你脑袋吹似的'替换抽象描述，增强画面感和代入感。",
+    "category": "去AI痕迹",
+    "tier": "daily",
+    "appliesTo": [
+      "deai"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-03T09:09:02.795Z"
+  },
+  {
+    "id": "1780477947401",
+    "name": "自学习·删减比喻句和冗余感官描写，改用短...",
+    "content": "删减比喻句和冗余感官描写，改用短促直接的叙述。",
+    "category": "去AI痕迹",
+    "tier": "daily",
+    "appliesTo": [
+      "deai"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-03T09:12:27.401Z"
+  },
+  {
+    "id": "1780477947407",
+    "name": "自学习·避免使用拟声词或细节堆砌，保持语...",
+    "content": "避免使用拟声词或细节堆砌，保持语言简洁。",
+    "category": "去AI痕迹",
+    "tier": "daily",
+    "appliesTo": [
+      "deai"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-03T09:12:27.407Z"
+  },
+  {
+    "id": "1780496325147",
+    "name": "删减冗余副词",
+    "content": "删除句中不必要的副词（如\"猛地\"），简化表达，让动作更直接有力。",
+    "category": "去AI痕迹",
+    "tier": "daily",
+    "appliesTo": [
+      "deai"
+    ],
+    "usageCount": 0,
+    "pinned": false,
+    "enabled": true,
+    "createdAt": "2026-06-03T14:18:45.164Z"
+  }
+]
